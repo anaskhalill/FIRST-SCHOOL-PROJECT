@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos & Music</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    <table class="slm">
+        <tr>
+            <td id="image_td">
+                <div>
+                    <a href="index.html"><img id="back" src="Image/back.png" alt="error"></a>
+                </div>
+            </td>
+            <td>   
+                <div class="icon-bar">
+                    <a href="index.html"><img src="Image/home1.png" alt="error"></a> 
+                    <a href="emails.html"><img src="Image/mail.png" alt="error"></a> 
+                    <a href="sm.html"><img src="Image/social.png" alt="error"></a>
+                    <a href="study.html"><img src="Image/Study.png" alt="error"></a>
+                    <a href="learn.html"><img src="Image/learn.png" alt="error"></a>
+                    <a href="shop.html"><img src="Image/shop1.png" alt="error"></a>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <header>
+        <h1>Sign Up To Enter The Shop</h1>
+    </header>
+    <section>
+        <fieldset>
+            <legend>Identification</legend>
+            <form action="enter.html">
+                <label for="nom">Nom : *</label>
+                <input type="text" id="nom" name="nom" required placeholder="Votre nom"><br>
+                <label for="pnom">Prénom : *</label>
+                <input type="text" id="pnom" name="prenom" required placeholder="Votre prénom"><br>
+                <label>Genre :</label>
+                <input type="radio" id="homme" name="genre" value="homme" checked> Homme
+                <input type="radio" id="femme" name="genre" value="femme"> Femme <br>
+                <label for="dte">Date de naissance :</label>
+                <input type="date" id="dte" name="date_naissance"><br>
+                <label for="slct">Adresse :</label>
+                <select id="slct" name="adresse">
+                    <option value="ariana" selected>Ariana</option>
+                    <option value="ben arous">Ben Arous</option>
+                </select><br>
+                <label for="mail">Adresse mail : </label>
+                <input type="email" id="mail" name="email" placeholder="foulen@gmail.com"><br>
+                <label for="pwd">Mot De Passe : </label>
+                <input type="password" id="pwd" name="code" minlength="6" maxlength="10" placeholder="*******"><br>
+                <div class="button-container"><br><br>
+                    <input type="submit" value="Valider">
+                    <input type="reset" value="Effacer">
+                </div>
+            </form>
+        </fieldset>
+    </section>
+</body>
+</html>

@@ -1,0 +1,311 @@
+body {
+    background-color: #89bb00;
+    animation: bg-color 10s infinite;
+}
+@keyframes bg-color {
+    0% { background-color: #89bb00; }
+    20% { background-color: #b3910a; }
+    40% { background-color: #1abc9c; }
+    60% { background-color: #3498db; }
+    80% { background-color: #9b59b6; }
+    100% { background-color: #89bb00; }
+}
+table{
+    width: 100%;
+}
+#image_td img{
+    transition: transform.3s;
+    width: 130px;
+}
+#image_td img:hover{
+    transform:scale(1.5);
+}
+a img{
+    width: 60px;
+}
+.icon-bar{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-left: -3%;
+}
+.icon-bar a {
+    margin: auto 20px;
+    transition: all 0.1s ease;
+}
+.icon-bar a:hover{
+    transform:scale(1.5);
+}
+#image_td{
+    width: 100px;
+}
+h1{
+    color: #291b04;
+    font-size: 60px;
+    font-family: fantasy;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-image: linear-gradient(gold, gold);
+    background-size: 100% 10px;
+    background-repeat: no-repeat;
+    background-position: 100% 0;
+    transition: background-size .7s, background-position .5s ease-in-out;
+}
+h1:hover {
+    background-size: 100% 100%;
+    background-position: 100%;
+    transition: background-position .7s, background-size .5s ease-in-out;
+}
+h2{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    margin: 100px;
+    font-family: serif;
+    text-shadow: 1px 1px 1px black;
+}
+h5{
+    color: rgba(37, 71, 206, 0.473);
+}
+.vl {
+    border-left: 1px solid white;
+    height: 350px;
+}
+.first #image img{
+    width: 300px;
+}
+.first h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.first #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.first{
+    margin: auto;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.second #image img{
+    width: 350px;
+}
+.second h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.second #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.second{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.third #image img{
+    width: 300px;
+}
+.third h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.third #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.third{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.fourth #image img{
+    width: 300px;
+}
+.fourth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.fourth #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.fourth{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.fifth #image img{
+    width: 350px;
+}
+.fifth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.fifth #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.fifth{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.sixth #image img{
+    width: 350px;
+}
+.sixth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.sixth #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.sixth{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+
+.seventh #image img{
+    width: 300px;
+}
+.seventh h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.seventh #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.seventh{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.eighth #image img{
+    width: 300px;
+}
+.eighth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.eighth #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.eighth{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 100px;
+    border: 1px solid white;
+}
+
+.nineth #image img{
+    width: 300px;
+}
+.nineth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.nineth #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.nineth{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.tenth #image img{
+    width: 300px;
+}
+.tenth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.tenth #txt p{
+    color: white;
+    font-size: 25px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.tenth{
+    margin: auto;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}

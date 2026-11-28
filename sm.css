@@ -1,0 +1,133 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #89bb00;
+  animation: bg-color 10s infinite;
+}
+@keyframes bg-color {
+  0% { background-color: #89bb00; }
+  20% { background-color: #b3910a; }
+  40% { background-color: #1abc9c; }
+  60% { background-color: #3498db; }
+  80% { background-color: #9b59b6; }
+  100% { background-color: #89bb00; }
+}
+.wrapper{
+  height: 400px;
+  width: 320px;
+  perspective: 1000px;
+}
+.wrapper .card{
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  padding: 5px;
+  border-radius: 20%;
+  transform: translateY(0deg);
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  background-color:#0c1741a6;
+  transition: all 0.5s ease;
+}
+.wrapper:hover .front-face{
+  transform: rotateY(-180deg);
+}
+.wrapper .card img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20%;
+}
+.wrapper .back-face{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+  transform: rotateY(180deg);
+}
+.wrapper:hover .back-face{
+  transform: rotateY(0deg);
+}
+.wrapper .back-face img{
+  height: 150px;
+  width: 150px;
+  padding: 5px;
+  border-radius: 50%;
+  background-color:rgb(255, 255, 255);
+}
+.wrapper .back-face .info{
+  text-align: center;
+  font-family: cursive;
+}
+.back-face .info .title{
+  font-size: 30px;
+  font-family: fantasy;
+  color: #a7a7a7;
+  text-shadow: 1px 1px 1px black;
+}
+.back-face .info p{
+  color: #ffffff;
+  text-shadow: 1px 1px 1px rgb(0, 0, 0);
+  font-family: monospace;
+}
+.back-face ul{
+  display: flex;
+}
+.back-face ul a{
+  height: 40px;
+  width: 40px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+}
+.back-face ul a:hover{
+  border-color:rgb(0, 0, 0);
+}
+table{
+  margin: auto;
+  border-spacing: 100px;
+}
+#back{
+  width: 70px;
+  margin: 30px;
+  transition: all 0.1s ease;
+}
+#back:hover{
+  transform:scale(1.3);
+}
+#back:active{
+  transform: scale(0.9);
+}
+#image_td{
+  width: 100px;
+}
+.icon-bar{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  margin-left: -3%;
+}
+.icon-bar a {
+  margin: auto 20px;
+  transition: all 0.1s ease;
+}
+.icon-bar a:hover{
+  transform:scale(1.5);
+}
+.slm{
+  width: 100%;
+  border-collapse: collapse;
+}
+a img{
+  width: 60px;
+}
+.tb h1{
+  font-family: fantasy;
+  font-size: 40px;
+}

@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development</title>
+    <style>
+    body{
+    background-color:#112161;
+}
+table{
+    width: 100%;
+}
+#image_td img{
+    transition: transform.3s;
+    width: 130px;
+}
+#image_td img:hover{
+    transform:scale(1.5);
+}
+a img{
+    width: 60px;
+}
+.icon-bar{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-left: -3%;
+}
+.icon-bar a {
+    margin: auto 20px;
+    transition: all 0.1s ease;
+}
+.icon-bar a:hover{
+    transform:scale(1.5);
+}
+#image_td{
+    width: 100px;
+}
+h1{
+    color: #291b04;
+    font-size: 60px;
+    font-family: fantasy;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-image: linear-gradient(gold, gold);
+    background-size: 100% 10px;
+    background-repeat: no-repeat;
+    background-position: 100% 0;
+    transition: background-size .7s, background-position .5s ease-in-out;
+}
+h1:hover {
+    background-size: 100% 100%;
+    background-position: 100%;
+    transition: background-position .7s, background-size .5s ease-in-out;
+}
+h2{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    margin: 100px;
+    font-family: serif;
+    text-shadow: 1px 1px 1px black;
+}
+h5{
+    color: rgba(37, 71, 206, 0.473);
+}
+.vl {
+    border-left: 1px solid white;
+    height: 350px;
+}
+.first #image img{
+    width: 300px;
+}
+.first h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.first #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.first{
+    margin: auto;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.second #image img{
+    width: 350px;
+}
+.second h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.second #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.second{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.third #image img{
+    width: 300px;
+}
+.third h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.third #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.third{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.fourth #image img{
+    width: 300px;
+}
+.fourth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.fourth #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.fourth{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.fifth #image img{
+    width: 300px;
+}
+.fifth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.fifth #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.fifth{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.sixth #image img{
+    width: 300px;
+}
+.sixth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.sixth #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.sixth{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+
+.seventh #image img{
+    width: 300px;
+}
+.seventh h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.seventh #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.seventh{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.eighth #image img{
+    width: 300px;
+}
+.eighth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.eighth #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.eighth{
+    margin-left: 20%;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 100px;
+    border: 1px solid white;
+}
+
+.nineth #image img{
+    width: 300px;
+}
+.nineth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.nineth #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.nineth{
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+
+.tenth #image img{
+    width: 300px;
+}
+.tenth h3{
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    text-shadow: 1px 2px 2px black;
+}
+.tenth #txt p{
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.tenth{
+    margin: auto;
+    width: 80%;
+    background-color:rgba(37, 71, 206, 0.473);
+    border-radius: 70px;
+    border: 1px solid white;
+}
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td id="image_td">
+                <div>
+                <img src="Image/A.gif" alt="error">
+                </div>
+            </td>
+            <td>   
+                <div class="icon-bar">
+                    <a href="page1dark.html"><img src="Image/home1.png" alt="error"></a> 
+                    <a href="emailsdark.html"><img src="Image/mail.png" alt="error"></a> 
+                    <a href="smdark.html"><img src="Image/social.png" alt="error"></a>
+                    <a href="studydark.html"><img src="Image/Study.png" alt="error"></a>
+                    <a href="learndark.html"><img src="Image/learn.png" alt="error"></a>
+                    <a href="shopdark.html"><img src="Image/shop.png" alt="error"></a>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <h1>Web Development</h1>
+    <h2>Web Development Refers To The Process Of Creating And Maintaining Websites Or Web Applications<br>
+        It Involves A Combination Of Different Skills And Technologies To Bring A Website To Life. Here's A Simplified Overview</h2>
+    <table class="first">
+        <tr>
+            <td id="image"><img src="Image/front_end.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Front-end Development</h3>
+                <p>This is the part of web development that users interact with <br>
+                directly.It involves designing and coding the visual elements <br>
+                of a website, such as the layout,<br>
+                colors, fonts, and interactive features. Front-end developers use languages like HTML,<br>
+                CSS, and JavaScript to create the user interface.</p>
+               <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/js_css_html.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="second">
+        <tr>
+            <td id="image"><img src="Image/PHP_Python_Ruby_Node.js.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Back-end Development</h3>
+            <p>This is the behind-the-scenes work that powers the website.<br>
+                Back-end developers handle server-side scripting, databases, and <br>
+                the logic that makes a website function.Common back-end languages include<br>
+                PHP, Python,Ruby, and Node.js.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/Back_end.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="third">
+        <tr>
+            <td id="image"><img src="Image/full_stack.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Full-stack Development</h3>
+            <p>Some developers work on both the front-end and <br>
+                back-end,and they are known as full-stack developers.They have a <br>
+                broad range of skills and can handle all aspects <br>
+                of web development.</p>
+                <h5>.</h5>
+                <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/full-stack-development.png" alt="error"></td>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <table class="fourth">
+        <tr>
+            <td id="image"><img src="Image/sql.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Databases</h3>
+            <p>Websites often need to store and retrieve data.<br>
+                Databases, such as MySQL, PostgreSQL, or MongoDB,<br>
+                are used to manage this information.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/databases.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="fifth">
+        <tr>
+            <td id="image"><img src="Image/Frameworks_and_Libraries.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Frameworks and Libraries</h3>
+            <p>Developers use frameworks and libraries to streamline the development process.<br>
+                For example, front-end frameworks like React or Vue.js help with building user interfaces,<br>
+                while back-end frameworks like Django or Express<br>
+                assist in server-side development.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/django.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="sixth">
+        <tr>
+            <td id="image"><img src="Image/git.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Version Control</h3>
+            <p>Developers use version control <br>
+                systems like Git to track changes to their <br>
+                code and collaborate with others.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/git2.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="seventh">
+        <tr>
+            <td id="image"><img src="Image/web.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Web Browsers</h3>
+            <p>Understanding how web browsers like Chrome, Firefox, <br>
+                or Safari render and display websites is crucial for web developers. Cross-browser compatibility ensures <br>
+                that a website looks and functions consistently <br>
+                across different browsers.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/google.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="eighth">
+        <tr>
+            <td id="image"><img src="Image/resolution.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Responsive Design</h3>
+            <p>With the variety of devices used to access <br>
+                the internet, it's essential to create websites that <br>
+                work well on desktops, tablets, and smartphones. <br>
+                Responsive design ensures a seamless user <br>
+                experience across different screen sizes.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/Responsive_Design.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="nineth">
+        <tr>
+            <td id="image"><img src="Image/testing.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Testing and Debugging</h3>
+            <p>Developers test their code to identify <br>
+                and fix errors or bugs. Tools like Chrome <br>
+                Developer Tools help in debugging and <br>
+                optimizing web pages.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/debugging.png" alt="error"></td>
+        </tr>
+    </table>
+    <br>
+    <table class="tenth">
+        <tr>
+            <td id="image"><img src="Image/deploy.png" alt="error"></td>
+            <td><div class="vl"></div></td>
+            <td id="txt"><h3>Deployment</h3>
+            <p>Once a website is ready, it needs to be deployed <br>
+                to a web server so that users can access it. <br>
+                Various hosting services and platforms <br>
+                facilitate this process.</p>
+                <h5>.</h5>
+            </td>
+            <td><div class="vl"></div></td>
+            <td id="image"><img src="Image/Deployment.png" alt="error"></td>
+        </tr>
+    </table>
+    <h2>Web development is a dynamic field, and staying updated with the latest technologies and trends is crucial for success. It's a combination <br>
+        of creativity and problem-solving, as developers strive to create user-friendly and efficient web experiences.</h2>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos & Music</title>
+    <style>
+  *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body{
+  display: grid;
+  height: 100%;
+  width: 100%;
+  background-color:#112161;
+}
+table{
+  margin: auto;
+  border-spacing: 100px;
+}
+#back{
+  width: 70px;
+  margin: 30px;
+  transition: all 0.1s ease;
+}
+#back:hover{
+  transform:scale(1.3);
+}
+#back:active{
+  transform: scale(0.9);
+}
+.icon-bar{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  margin-left: -12%;
+}
+.icon-bar a {
+  margin: auto 20px;
+  transition: all 0.1s ease;
+}
+.icon-bar a:hover{
+  transform:scale(1.5);
+}
+.slm{
+  width: 100%;
+  border-collapse: collapse;
+}
+a img{
+  width: 60px;
+}
+h1{
+  text-align: center;
+  color: white;
+  text-shadow: 2px 1px 2px black;
+  font-family: monospace;
+  letter-spacing: 1px;
+  font-size: 35px;
+}
+.klm{
+  width: 90%;
+}
+th{
+    background-color: rgb(0, 0, 0);
+}
+.klm,th,.klm td{
+  border: 2px solid rgb(255, 255, 255);
+  border-collapse: collapse;
+  font-size: 30px;
+  padding: 20px;
+  color: white;
+}
+    </style>
+</head>
+<body>
+    <table class="slm">
+        <tr>
+            <td id="image_td">
+                <div>
+                    <a href="page1dark.html"><img id="back" src="Image/back.png" alt="error"></a>
+                </div>
+            </td>
+            <td>   
+                <div class="icon-bar">
+                    <a href="page1dark.html"><img src="Image/home1.png" alt="error"></a> 
+                    <a href="emailsdark.html"><img src="Image/mail.png" alt="error"></a> 
+                    <a href="smdark.html"><img src="Image/social.png" alt="error"></a>
+                    <a href="studydark.html"><img src="Image/Study1.png" alt="error"></a>
+                    <a href="learndark.html"><img src="Image/learn.png" alt="error"></a>
+                    <a href="shopdark.html"><img src="Image/shop.png" alt="error"></a>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <h1>Everything we haven't studied in Css</h1>
+    <br><br><br>
+    <table class="klm">
+        <tr>
+            <th>Emails</th>
+            <td>- transition: all 0.1s ease;</td>
+            <td>
+                - Transition : Switching from one state to another<br>
+                - all : Applies to everyone<br>
+                - 0.1s : Duration<br>
+                - ease : speed gradually
+            </td>
+            <tr>
+                <td></td>
+                <td>- transform:scale(1.3);</td>
+                <td>- Enlarge the item by 30% of its size</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- position: relative;</td>
+                <td>- Location is determined according to dimensions : Top,Bottom,Right,Left</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- position: absolute;</td>
+                <td>- Location is determined by the dimensions of the surrounding objects</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- opacity: 0;</td>
+                <td>- The item will never be visible</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- transform: translateX(-50%);</td>
+                <td>- Move item by -50%</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- transition: transform.1s;</td>
+                <td>- Effect such as move and rotate for 1 second</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- display: flex;</td>
+                <td>- Organize elements side by side within a larger element</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- justify-content: center;</td>
+                <td>- Place the elements in the middle within the larger element</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- perspective: 1000px;</td>
+                <td>- Placed with 3D elements to determine how they will appear to the viewer</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- backface-visibility: hidden;</td>
+                <td>- When you move the element the background disappears</td>
+            </tr>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <th>Index</th>
+            <td>- align-items: center;</td>
+            <td>- Place the element in the middle inside another element</td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <tr>
+                <th>Site</th>
+                <td>- background-size: 100%;</td>
+                <td>- Background size</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- background-repeat: no-repeat;</td>
+                <td>- The background comes at once</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- background-position: 100%;</td>
+                <td>- Background Position</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- transition: ease-in-out;</td>
+                <td>- It speeds up and slows down</td>
+            </tr>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <tr>
+                <th>Social Media</th>
+                <td>- transform-style: preserve-3d;</td>
+                <td>- The element remains 3D even after conversion</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- object-fit: cover;</td>
+                <td>- Hides the item underneath</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- justify-content: space-evenly;</td>
+                <td>- The elements are organized evenly along the horizontal axis</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- flex-direction: column;</td>
+                <td>- Arrange the items towards the bottom</td>
+            </tr>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <th>Study</th>
+            <td>- display: grid;</td>
+            <td>- It makes the screen look like a grid and distributes the elements in an organized manner</td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <tr>
+                <th>Body</th>
+                <td>- animation: bg-color 10s infinite;</td>
+                <td>- apply an animation called bg-color to the element, with a duration of 10 seconds, and it should repeat indefinitely.</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>- @keyframes bg-color</td>
+                <td>- an animation that changes the background color of an element over a specified duration</td>
+            </tr>
+        </tr>
+    </table>
+</body>
+</html>
